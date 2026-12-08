@@ -1,0 +1,107 @@
+# ============================================================
+#  TELEGRAM BOTLAR — .gitignore
+#  Bu repo "arxiv" — kod o'zgartirilmaydi, faqat maxfiy ma'lumot himoyalanadi
+# ============================================================
+
+# --- 🔴 SECRETS (eng muhim) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+.npmrc
+.netrc
+.git-credentials
+.pgpass
+secrets.json
+credentials.json
+service-account*.json
+config.local.php
+local.php
+token.txt
+tokens.txt
+bot_token.txt
+api_key.txt
+
+# --- Token/sertifikat shablonlari ---
+# Real tokenlar repo'da PASTE_YOUR_..._HERE bilan almashtirilgan
+
+# --- Ma'lumotlar bazasi va dump'lar ---
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.dump
+*.bak.sql
+
+# --- Loglar (token oqib ketishi mumkin) ---
+*.log
+logs/
+error_log
+*.log.*
+
+# --- PHP ---
+vendor/
+composer.lock
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- OS ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- Temp / build ---
+*.tmp
+*.temp
+*.orig
+*.rej
+dist/
+build/
+out/
+cache/
+tmp/
+
+# --- Session / runtime fayllar ---
+*.session
+*.session-journal
+sessions/
+storage/
+runtime/

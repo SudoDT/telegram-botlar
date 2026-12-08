@@ -1,0 +1,172 @@
+================================================================================
+                          LITSENZIYA / LICENSE
+================================================================================
+
+⚠️  BU REPOZITORIY LITSENZIYAGA EGA EMAS
+    THIS REPOSITORY IS NOT LICENSED
+--------------------------------------------------------------------------------
+
+Copyright (c) 2026 — Repository maintainer: SudoDT
+                       https://github.com/SudoDT
+
+Barcha huquqlar saqlab qolingan / ALL RIGHTS RESERVED
+
+
+--------------------------------------------------------------------------------
+1. ASOSIY QOIDA / CORE STATEMENT
+--------------------------------------------------------------------------------
+
+Ushbu repozitoriy (keyingi o'rinlarda "Repo") hech qanday ochiq kodli litsenziya
+ostida tarqatilmaydi. Repo muallifi (SudoDT) ushbu Repo tarkibidagi kodning
+muallifi EMAS va unga egalik huquqini TALAB QILMAYDI.
+
+This repository (the "Repo") is NOT distributed under any open-source license.
+The repository maintainer (SudoDT) is NOT the author of the code contained in
+this Repo and does NOT claim ownership over it.
+
+Repo — faqatgina to'plam (agregator/arxiv). Undagi har bir fayl o'z muallifiga
+tegishli bo'lib, o'z mualliflik huquqi ostida qoladi.
+
+The Repo is a mere collection (aggregator/archive). Every file within it belongs
+to its respective author and remains under that author's copyright.
+
+
+--------------------------------------------------------------------------------
+2. MANBALAR MA'LUM EMAS / PROVENANCE UNKNOWN
+--------------------------------------------------------------------------------
+
+Ushbu Repodagi fayllar uchinchi shaxs tomonidan taqdim etilgan arxivdan olingan.
+Har bir faylning aniq manbasi, muallifi va litsenziyasi NOMA'LUM.
+
+The files in this Repo were obtained from an archive supplied by a third party.
+The exact source, authorship and license of each file are UNKNOWN.
+
+
+--------------------------------------------------------------------------------
+3. RUXSAT ETILGAN FOYDALANISH / PERMITTED USE
+--------------------------------------------------------------------------------
+
+Quyidagilar RUXSAT ETILGAN:
+
+  ✅ Shaxsiy (non-commercial) o'rganish maqsadida o'qish va tahlil qilish
+  ✅ O'qitish va ta'lim maqsadida namuna sifatida ko'rsatish
+  ✅ Repoga havola berish (linking)
+  ✅ GitHub "Star" qo'yish va "Watch" qilish
+  ✅ GitHub'ning standart "Fork" funksiyasidan foydalanish (o'z shaxsiy
+     nusxangizni yaratish) — faqat shaxsiy o'rganish uchun
+  ✅ Repo'ni to'liq yoki qisman yuklab olish (arxiv sifatida)
+
+THE FOLLOWING IS PERMITTED:
+
+  ✅ Reading and analysing for personal (non-commercial) study
+  ✅ Showing as an example for teaching and educational purposes
+  ✅ Linking to the Repo
+  ✅ Starring and watching on GitHub
+  ✅ Using GitHub's standard "Fork" feature (creating your own private copy)
+     — for personal study only
+--------------------------------------------------------------------------------
+4. TAQIQLANGAN FOYDALANISH / PROHIBITED USE
+--------------------------------------------------------------------------------
+
+Quyidagilar QAT'IYAN TAQIQLANGAN:
+
+  ❌ Kodni tijoriy maqsadda ishlatish yoki sotish
+  ❌ Kodni o'z nomingiz bilan nashr etish yoki "muallif" deb ko'rsatish
+  ❌ Kodni qayta tarqatish (redistribution) — na o'zgartirilgan, na o'zgartirilmagan
+  ❌ Kodni o'zgartirib, uni yangi loyiha sifatida e'lon qilish
+  ❌ Kodni AI modelini o'qitish (training) maqsadida ishlatish
+
+THE FOLLOWING IS STRICTLY PROHIBITED:
+
+  ❌ Commercial use or sale of the code
+  ❌ Publishing the code under your own name or claiming authorship
+  ❌ Redistribution — whether modified or unmodified
+  ❌ Modifying the code and announcing it as a new project
+  ❌ Using the code for AI model training
+
+
+--------------------------------------------------------------------------------
+5. XAVFSIZLIK OGOHLANTIRISHI / SECURITY WARNING
+--------------------------------------------------------------------------------
+
+🔴 MUHIM: Ushbu Repodagi kod TEKSHIRILMAGAN va XAVFSIZLIGI KAFOLATLANMAGAN.
+
+Bu botlar Telegram bot tokenlari, to'lov tizimlari (Payme, Click, Uzum),
+ma'lumotlar bazalari va uchinchi tomon API'lari bilan ishlaydi. Kodda
+zaifliklar, backdoor'lar yoki xavfli amallar bo'lishi mumkin.
+
+  • Kodni production muhitida ISHLATMANG
+  • Hech qanday real token yoki API kalitni bu kodga QO'YMANG
+  • Repodagi barcha tokenlar `PASTE_YOUR_..._HERE` bilan almashtirilgan
+  • Har bir faylni ishlatishdan oldin TO'LIQ o'qib chiqing va tahlil qiling
+
+🔴 IMPORTANT: The code in this Repo is UNAUDITED and its security is NOT
+GUARANTEED.
+
+These bots handle Telegram bot tokens, payment systems (Payme, Click, Uzum),
+databases and third-party APIs. The code may contain vulnerabilities,
+backdoors or unsafe operations.
+
+  • DO NOT run this code in a production environment
+  • DO NOT put any real token or API key into this code
+  • All tokens in the Repo have been replaced with `PASTE_YOUR_..._HERE`
+  • Read and analyse each file IN FULL before using it
+
+
+--------------------------------------------------------------------------------
+6. HUQUQ EGASINING MUROJAATI / RIGHTS HOLDER TAKEDOWN
+--------------------------------------------------------------------------------
+
+Agar siz ushbu Repodagi biror faylning muallifi yoki huquq egasi bo'lsangiz va
+uning bu yerda joylashganidan norozi bo'lsangiz, iltimos Repo egasiga murojaat
+qiling:
+
+  GitHub: https://github.com/SudoDT
+
+Murojaatingiz 72 soat ichida ko'rib chiqiladi va so'ralgan fayl(lar) darhol
+o'chiriladi. Hech qanday e'tiroz bildirilmaydi.
+
+If you are the author or rights holder of any file in this Repo and object to
+its presence here, please contact the repository owner:
+
+  GitHub: https://github.com/SudoDT
+
+Your request will be reviewed within 72 hours and the requested file(s) will be
+removed immediately. No objection will be raised.
+
+
+--------------------------------------------------------------------------------
+7. KAFOLATSIZLIK / NO WARRANTY
+--------------------------------------------------------------------------------
+
+Ushbu Repo "QANDAY BO'LSA, SHUNDAY" (AS IS) taqdim etiladi, hech qanday
+kafolatsiz — na aniq, na nazarda tutilgan. Repo egasi kodning to'g'ri
+ishlashi, xavfsizligi yoki qonuniyligi uchun javobgar EMAS.
+
+This Repo is provided "AS IS", without warranty of any kind — neither express
+nor implied. The repository owner is NOT liable for the correctness, security
+or legality of the code.
+
+Foydalanuvchi kodni ishlatishdan kelib chiqadigan BARCHA huquqiy, moliyaviy va
+boshqa oqibatlar uchun to'liq javobgardir.
+
+The user bears full responsibility for ALL legal, financial and other
+consequences arising from the use of the code.
+
+
+--------------------------------------------------------------------------------
+8. LITSENZIYA OLISH / OBTAINING A LICENSE
+--------------------------------------------------------------------------------
+
+Agar sizga ushbu kodni tijoriy maqsadda ishlatish huquqi kerak bo'lsa, buni
+faqatgina ASL MUALLIF bilan kelishib hal qilishingiz mumkin. Repo egasi bunday
+ruxsat bera OLMAYDI, chunki u kodning huquq egasi emas.
+
+If you need the right to use this code commercially, this can only be arranged
+with the ORIGINAL AUTHOR. The repository owner CANNOT grant such permission,
+as they are not the rights holder of the code.
+
+
+================================================================================
+                    Oxirgi yangilanish / Last updated: 2026
+================================================================================

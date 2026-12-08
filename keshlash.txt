@@ -1,0 +1,75 @@
+Siz  altron ai modelmni takomillashtrsh optimallashtrsh kuchaytirish uchun mutaxasissiz. Quyidagi vazifani bajaring:
+
+## Vazifa
+Altron loyihasining mavjud papka strukturasini tahlil qiling, 
+so'ng quyidagi chat tarixi va keshlash tizimini shu strukturaga 
+moslashtiring va to'liq implement qiling.
+
+## Kerakli funksionallik
+
+### 1. Chat tarixi papka strukturasi
+Altron root papkasi ichida "Chat tarixi" papkasi yarating.
+Ichida sana bo'yicha papkalar:
+  Chat tarixi/
+    2026.12.03/
+      2026.12.03 09:15/
+      2026.12.03 14:42/
+    2026.12.04/
+      2026.12.04 11:30/
+
+Har bir vaqt papkasi ichida:
+- chat.db          (SQLite — xabarlar, metadata)
+- cache.bin        (Anthropic prompt cache)
+- artifacts/       (chat davomida yaratilgan fayllar)
+
+### 2. SQLite sxemasi (chat.db)
+Kamida quyidagi jadvallar bo'lsin:
+
+messages — xabarlar
+  id, role (user/assistant), content (TEXT), 
+  timestamp, token_count, model_used
+
+session — session ma'lumotlari
+  provider, model, system_prompt, created_at, 
+  last_active, total_tokens_used
+
+cache_meta — kesh ma'lumotlari
+  cache_key, created_at, expires_at, 
+  token_saved, hit_count
+
+### 3. Anthropic prompt cache integratsiyasi
+Har yangi chat ochilganda:
+- Avvalgi sana papkalaridan oxirgi cache.bin ni topsin
+- Agar yaroqli kesh mavjud bo'lsa — qayta ishlatsin
+- System prompt va takroriy kontekstni cache_control: ephemeral 
+  bilan belgilash
+- Har API chaqiruvdan keyin tejilgan tokenlarni cache_meta ga yozsin
+
+### 4. Eski chat ochish
+Foydalanuvchi "Chat tarixi" dan eski vaqt papkasini ochganda:
+- chat.db dan barcha xabarlarni yuklash
+- artifacts/ papkasidan fayllarni tiklash  
+- Shu chat go'yo hozir ochilgandek ishlashi kerak
+- Davom ettirish mumkin bo'lsin (yangi xabar yozsa — shu db ga qo'shilsin)
+
+### 5. Yangi chat (New Chat)
+Yangi chat ochilganda:
+- Bugungi sana papkasini tekshir, yo'q bo'lsa yarat
+- Hozirgi vaqt bilan yangi papka yarat (2026.12.06 14:20)
+- Bo'sh chat.db initsializatsiya qil
+- Oldingi keshni meros qilib ol (token tejash uchun)
+
+## Muhim talablar
+- Mavjud Altron papka strukturasini BUZMA, unga qo'shib ishlat
+- Ko'p provayderli tizim (OpenAI, Anthropic, Gemini va h.k.) bilan ishlashni saqlat
+- Xatolar bo'lsa — chat.db ga log yoz, dastur to'xtamasin
+- Papka nomlari OS ga mos bo'lsin (Windows/Linux/Mac)
+
+## Bajarish tartibi
+1. Avval mavjud Altron strukturasini o'qi va tahlil qil
+2. Qaysi fayllar mavjudligini aniqla (main.py, config, db va h.k.)
+3. Shu strukturaga mos implement yoz
+4. O'zgartirilgan/yaratilgan fayllar ro'yxatini ko'rsat
+5. Qanday ishlatish kerakligini qisqacha tushuntir
+
+Hozir Altron papka strukturasini o'qishdan boshlang.
